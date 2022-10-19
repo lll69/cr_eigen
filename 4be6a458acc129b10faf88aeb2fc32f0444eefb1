@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6a1d9f7_2ec92a61",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1314845
+      },
+      "writtenOn": "2022-10-19T20:05:45Z",
+      "side": 1,
+      "message": "LGTM, but looks like I don\u0027t have permission to give CR+2 in this repo.",
+      "revId": "4be6a458acc129b10faf88aeb2fc32f0444eefb1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
