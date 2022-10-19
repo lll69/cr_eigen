@@ -16,6 +16,24 @@
       "message": "LGTM, but looks like I don\u0027t have permission to give CR+2 in this repo.",
       "revId": "4be6a458acc129b10faf88aeb2fc32f0444eefb1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8243be15_4656a95b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1534724
+      },
+      "writtenOn": "2022-10-19T21:22:22Z",
+      "side": 1,
+      "message": "Thanks Tom, I asked the git team how to proceed in https://crbug.com/1376243#c3",
+      "parentUuid": "d6a1d9f7_2ec92a61",
+      "revId": "4be6a458acc129b10faf88aeb2fc32f0444eefb1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
