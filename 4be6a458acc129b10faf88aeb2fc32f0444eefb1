@@ -34,6 +34,24 @@
       "parentUuid": "d6a1d9f7_2ec92a61",
       "revId": "4be6a458acc129b10faf88aeb2fc32f0444eefb1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ce82cbd4_f2e7666b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1534724
+      },
+      "writtenOn": "2022-10-20T15:54:59Z",
+      "side": 1,
+      "message": "This should be fixed now. I see CR+2.",
+      "parentUuid": "8243be15_4656a95b",
+      "revId": "4be6a458acc129b10faf88aeb2fc32f0444eefb1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
