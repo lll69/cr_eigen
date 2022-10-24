@@ -16,6 +16,24 @@
       "message": "Even with this patch, the command:\n\n```\ncros_sdk USE\u003ddoc emerge-nocturne eigen\n```\n\nis still failing with the same error. Not sure why...\n\nI tried this command in a clean environment with none of the pending CLs and I got the same error.\n\nAm I doing running it correctly? The bug description did not explain how to replicate the issue.",
       "revId": "b4e20b84a2eb35810fdc0467f08c7dbb2f3c546f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d74a8230_af7f728c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1314845
+      },
+      "writtenOn": "2022-10-24T21:21:12Z",
+      "side": 1,
+      "message": "Does it fail if you enter the chroot and run:\n\n```\nsudo USE\u003ddoc emerge-nocturne eigen\n```\n\nThat said, I\u0027m not sure if we actually build the docs (i.e., set `USE\u003ddoc`). The easiest way to check is probably to remove the patch in the ebuild and do a dry-run of the CL to see if it builds.",
+      "parentUuid": "4570a41c_8e39ceaf",
+      "revId": "b4e20b84a2eb35810fdc0467f08c7dbb2f3c546f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
