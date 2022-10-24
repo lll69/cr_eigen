@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4570a41c_8e39ceaf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1534724
+      },
+      "writtenOn": "2022-10-24T20:52:22Z",
+      "side": 1,
+      "message": "Even with this patch, the command:\n\n```\ncros_sdk USE\u003ddoc emerge-nocturne eigen\n```\n\nis still failing with the same error. Not sure why...\n\nI tried this command in a clean environment with none of the pending CLs and I got the same error.\n\nAm I doing running it correctly? The bug description did not explain how to replicate the issue.",
+      "revId": "b4e20b84a2eb35810fdc0467f08c7dbb2f3c546f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
