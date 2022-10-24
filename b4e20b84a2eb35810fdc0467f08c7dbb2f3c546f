@@ -34,6 +34,24 @@
       "parentUuid": "4570a41c_8e39ceaf",
       "revId": "b4e20b84a2eb35810fdc0467f08c7dbb2f3c546f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54274e90_172c5612",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1534724
+      },
+      "writtenOn": "2022-10-24T22:53:20Z",
+      "side": 1,
+      "message": "Yes, I have just tried the command above and it is still failing with the same error.\n\nOut of curiosity, does it also fail on your side? I mean, in the \"official\" workspace without cherry-picking any of the pending CLs.",
+      "parentUuid": "d74a8230_af7f728c",
+      "revId": "b4e20b84a2eb35810fdc0467f08c7dbb2f3c546f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
